@@ -1,0 +1,9 @@
+id,name,income,debt,credit_history,age,score,category,note,created_at
+16,zert,0.0,10000.0,5.0,30.0,51.29,Average,Moderate risk,2025-11-04 15:19:41
+17,neg,50000.0,-5000.0,6.0,28.0,60.0,Good,Low risk,2025-11-04 15:20:18
+18,old,80000.0,20000.0,9.0,70.0,58.4,Average,Moderate risk,2025-11-04 15:20:59
+19,young,25000.0,5000.0,0.0,18.0,36.82,Poor,High risk – needs improvement,2025-11-04 15:22:09
+20,high,1000000.0,10000.0,10.0,45.0,95.57,Excellent,Highly creditworthy,2025-11-04 15:22:35
+21,indebt,50000.0,100000.0,2.0,25.0,16.07,Poor,High risk – needs improvement,2025-11-04 15:23:03
+22,mid,70000.0,15000.0,7.0,38.0,58.17,Average,Moderate risk,2025-11-04 15:23:30
+23,po,90000.0,40000.0,1.0,29.0,32.84,Poor,High risk – needs improvement,2025-11-04 15:23:58

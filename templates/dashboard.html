@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Credit Scoring Dashboard</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+  <div class="container">
+    <h1>📈 Credit Scoring Dashboard</h1>
+
+    <div class="actions">
+      <a href="/" class="btn">➕ Add New Applicant</a>
+      <a href="/export_csv" class="btn">📤 Export CSV</a>
+    </div>
+
+    <!-- ================= Charts Section ================= -->
+    <div class="charts">
+      <canvas id="categoryChart"></canvas>
+      <canvas id="riskMeter"></canvas>
+    </div>
+
+    <!-- ================= Applicants Table ================= -->
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Income</th>
+          <th>Debt</th>
+          <th>Credit History</th>
+          <th>Age</th>
+          <th>Score</th>
+          <th>Category</th>
+          <th>Note</th>
+          <th>Created At</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for a in applicants %}
+        <tr id="row-{{ a.id }}" class="{{ a.category | lower }}">
+          <td>{{ a.name }}</td>
+          <td>{{ a.income }}</td>
+          <td>{{ a.debt }}</td>
+          <td>{{ a.credit_history }}</td>
+          <td>{{ a.age }}</td>
+          <td>{{ a.score }}</td>
+          <td>{{ a.category }}</td>
+          <td>{{ a.note }}</td>
+          <td>{{ a.created_at }}</td>
+          <td>
+            <button class="delete-btn" onclick="deleteApplicant('{{ a.id }}')">🗑️</button>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Pass stats data safely -->
+  <script>
+    // eslint-disable-next-line
+    const stats = JSON.parse('{{ stats | tojson | safe }}');
+  </script>
+
+  <script src="/static/main.js"></script>
+</body>
+</html>

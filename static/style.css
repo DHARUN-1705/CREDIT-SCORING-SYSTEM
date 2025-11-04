@@ -1,0 +1,66 @@
+body {
+  background: #0f172a;
+  color: #f8fafc;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+}
+
+.btn {
+  display: inline-block;
+  margin: 8px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #2563eb, #10b981);
+  color: white;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: #ef4444;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #b91c1c;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+}
+
+th, td {
+  padding: 8px;
+  border-bottom: 1px solid #334155;
+}
+
+tr.excellent { background-color: rgba(16,185,129,0.15); }
+tr.good { background-color: rgba(37,99,235,0.15); }
+tr.average { background-color: rgba(234,179,8,0.15); }
+tr.poor { background-color: rgba(239,68,68,0.15); }
+
+.charts {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin: 30px 0;
+}
+
+canvas {
+  width: 400px;
+  height: 250px;
+}

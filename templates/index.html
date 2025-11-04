@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Credit Scoring</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+<div class="container">
+  <h1>AI Credit Scoring System</h1>
+
+  <form method="get" action="/">
+    <input name="name" placeholder="Name" required />
+    <input name="income" type="number" placeholder="Income" required />
+    <input name="debt" type="number" placeholder="Debt" required />
+    <input name="credit_history" type="number" min="0" max="10" placeholder="Credit History (0–10)" required />
+    <input name="age" type="number" min="18" max="100" placeholder="Age" required />
+    <button type="submit">Submit</button>
+  </form>
+
+  <a href="/dashboard" class="btn">Go to Dashboard</a>
+</div>
+</body>
+</html>
