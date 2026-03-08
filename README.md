@@ -78,63 +78,56 @@ Score Range	Category	Note
 
 🧩 Installation & Setup
 1️⃣ Clone the Repository
-bash
-Copy code
+
 git clone https://github.com/DHARUN-1705/CREDIT-SCORING-SYSTEM.git
 cd CREDIT-SCORING-SYSTEM
+
 2️⃣ Create a Virtual Environment
-bash
-Copy code
+
 python -m venv venv
+
 3️⃣ Activate It
 🪟 Windows:
-bash
-Copy code
+
 venv\Scripts\activate
+
 🐧 macOS / Linux:
-bash
-Copy code
+
 source venv/bin/activate
+
 4️⃣ Install Dependencies
-bash
-Copy code
+
 pip install -r requirements.txt
+
 5️⃣ Run the Application
-bash
-Copy code
+
 python app.py
-Your app will be live at → http://127.0.0.1:5000
 
 📊 Project Structure
-php
-Copy code
+
 CREDIT-SCORING-SYSTEM/
 │
-├── app.py                # Main Flask Application
-├── requirements.txt      # Dependencies
-├── applicants.csv        # Auto-synced CSV (after first entry)
-├── credit_data.db        # SQLite Database
+├── app.py                
+├── requirements.txt      
+├── applicants.csv        
+├── credit_data.db        
 │
 ├── static/
-│   ├── style.css         # Custom Dark Theme Styling
-│   └── main.js           # Chart.js Logic + Delete Functions
+│   ├── style.css         
+│   └── main.js           
 │
 └── templates/
-    ├── index.html        # Applicant Entry Page
-    └── dashboard.html    # Dashboard View
+    ├── index.html        
+    └── dashboard.html
+ 
 🧰 Example CSV Data
-csv
-Copy code
+
 name,income,debt,credit_history,age
 Aarav Kumar,75000,15000,8,29
 Meena Raj,45000,25000,6,34
 Dharun Senthil,120000,10000,9,25
 Gugan Prabhu,38000,12000,5,31
 Kamaleshwaran A,95000,40000,7,28
-🖼️ Screenshots
-Dashboard	Credit Table
-
-📝 (Add your own screenshots in a /screenshots folder and update these links.)
 
 🤝 Contributing
 Pull requests are welcome!
@@ -144,30 +137,11 @@ If you’d like to add a feature (like PDF report generation or ML integration),
 This project is licensed under the MIT License – feel free to use and modify it.
 
 🧑‍💻 Author
-Dharun Senthilkumar
+Dharun k s 
 🎓 B.Tech in Artificial Intelligence & Data Science
 📍 Vellalar College of Engineering and Technology
 💬 “Dream big, build real.”
 
-🌐 Connect
-🔗 GitHub: @DHARUN-1705
-📧 Email: Add your email here if you want contact
-
-yaml
-Copy code
-
----
-
-### 💡 How to Use It
-
-1. Create a new file in your repo:  
-   → `CREDIT-SCORING-SYSTEM/README.md`
-
-2. Paste the above content.
-
-3. (Optional) Add:
-   - A `preview.png` or screenshots folder
-   - Your GitHub email or LinkedIn link
 
 4. Commit and push:
    ```bash
