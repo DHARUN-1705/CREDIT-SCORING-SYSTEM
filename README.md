@@ -142,9 +142,3 @@ Dharun k s
 📍 Vellalar College of Engineering and Technology
 💬 “Dream big, build real.”
 
-
-4. Commit and push:
-   ```bash
-   git add README.md
-   git commit -m "Added detailed project README"
-   git push origin main
